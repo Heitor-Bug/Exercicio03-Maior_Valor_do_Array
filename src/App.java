@@ -4,9 +4,9 @@
 
 public class App {
     public static void main(String[] args) throws Exception {
-        int[] Array = {4,7,2,9,1};
+        int[] Array = {100,50,75};
         
-        System.out.println(encontrarMaior(Array));
+        System.out.println("Maior Valor: "+encontrarMaior(Array));
     }
 
     public static int encontrarMaior(int Array[]){
